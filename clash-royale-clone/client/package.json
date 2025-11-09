@@ -1,0 +1,29 @@
+{
+  "name": "clash-royale-clone",
+  "version": "1.0.0",
+  "description": "A clone of the popular game Clash Royale.",
+  "main": "src/main.ts",
+  "scripts": {
+    "start": "tsc && node dist/main.js",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "socket.io": "^4.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.0.0",
+    "jest": "^26.0.0",
+    "ts-jest": "^26.0.0",
+    "@types/jest": "^26.0.0",
+    "@types/node": "^14.0.0"
+  },
+  "keywords": [
+    "game",
+    "clash royale",
+    "clone"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
